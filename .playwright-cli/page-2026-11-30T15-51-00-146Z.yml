@@ -1,0 +1,310 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Zeisberg Arbeitsbühnenvermietung" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - img "Zeisberg Arbeitsbühnenvermietung" [ref=e4]
+    - navigation "Hauptmenü" [ref=e5]:
+      - link "Startseite" [ref=e6] [cursor=pointer]:
+        - /url: index.html
+      - link "Über uns" [ref=e7] [cursor=pointer]:
+        - /url: ueber-uns.html
+      - link "Arbeitsbühnen" [ref=e8] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html
+      - link "Mietgeräte für Bau & Garten" [ref=e9] [cursor=pointer]:
+        - /url: mietgeraete.html
+      - button "Service" [ref=e11] [cursor=pointer]:
+        - text: Service
+        - img [ref=e12]
+      - button "Einsatzbeispiele" [ref=e15] [cursor=pointer]:
+        - text: Einsatzbeispiele
+        - img [ref=e16]
+      - link "Kontakt" [ref=e18] [cursor=pointer]:
+        - /url: kontakt.html
+    - link "0177 9582309" [ref=e19] [cursor=pointer]:
+      - /url: tel:+491779582309
+      - img [ref=e20]
+      - text: 0177 9582309
+  - generic [ref=e22]:
+    - img "Rote LKW-Arbeitsbühne von Zeisberg" [ref=e23]:
+      - img [ref=e24]
+    - generic [ref=e27]:
+      - navigation "Brotkrumen" [ref=e28]:
+        - link "Startseite" [ref=e29] [cursor=pointer]:
+          - /url: index.html
+        - generic [ref=e30]: ›
+        - generic [ref=e31]: Kontakt
+      - heading "Kontakt" [level=1] [ref=e32]
+      - paragraph [ref=e33]: "Ruf an oder schreib uns: Wir beraten dich persönlich und melden uns schnell bei dir."
+      - generic [ref=e34]:
+        - link "Anrufen" [ref=e35] [cursor=pointer]:
+          - /url: tel:+491779582309
+        - link "Zum Formular" [ref=e36] [cursor=pointer]:
+          - /url: "#kontakt"
+  - generic [ref=e38]:
+    - heading "Kontaktdaten und Anfrage" [level=2] [ref=e39]
+    - paragraph [ref=e40]: Sag uns kurz, was du vorhast. Wir melden uns schnell bei dir mit der passenden Bühne.
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: "Bei Fragen am besten anrufen: Andre Zeisberg erreichst du unter 0177 9582309, Pascal Zeisberg unter 0174 1655526."
+        - generic [ref=e44]:
+          - img [ref=e45]
+          - generic [ref=e47]:
+            - generic [ref=e48]: Telefon
+            - link "0177 9582309" [ref=e49] [cursor=pointer]:
+              - /url: tel:+491779582309
+            - link "0174 1655526" [ref=e50] [cursor=pointer]:
+              - /url: tel:+491741655526
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: WhatsApp
+            - link "Nachricht schreiben" [ref=e56] [cursor=pointer]:
+              - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+            - generic [ref=e57]: Schreib uns kurz, was du brauchst. Wir melden uns bei dir.
+        - generic [ref=e58]:
+          - img [ref=e59]
+          - generic [ref=e62]:
+            - generic [ref=e63]: E-Mail
+            - link "info@zeisberg-arbeitsbuehnen.de" [ref=e64] [cursor=pointer]:
+              - /url: mailto:info@zeisberg-arbeitsbuehnen.de
+        - generic [ref=e65]:
+          - img [ref=e66]
+          - generic [ref=e69]:
+            - generic [ref=e70]: Betriebshof (Abholung)
+            - paragraph [ref=e71]:
+              - text: Tomphecke 20, Industriegebiet
+              - text: 41169 Mönchengladbach-Hardt
+            - link "Route planen →" [ref=e72] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=Tomphecke+20+41169+M%C3%B6nchengladbach
+        - generic [ref=e73]:
+          - img [ref=e74]
+          - generic [ref=e78]:
+            - generic [ref=e79]: Büro
+            - paragraph [ref=e80]:
+              - text: An der Nikolauskapelle 18
+              - text: 41169 Mönchengladbach
+        - generic [ref=e81]:
+          - img [ref=e82]
+          - generic [ref=e86]:
+            - generic [ref=e87]: Öffnungszeiten
+            - paragraph [ref=e88]: Abholung und Rückgabe nur nach telefonischer Absprache
+            - generic [ref=e89]: Wegen Auslieferungen und Außeneinsätzen sind wir nicht immer vor Ort. Bitte vereinbare vorher telefonisch einen Termin.
+        - generic [ref=e90]:
+          - paragraph [ref=e91]: "Wir sind für dich unterwegs in:"
+          - generic [ref=e92]:
+            - generic [ref=e93]: Mönchengladbach
+            - generic [ref=e94]: Niederkrüchten
+            - generic [ref=e95]: Brüggen
+            - generic [ref=e96]: Wegberg
+            - generic [ref=e97]: Erkelenz
+            - generic [ref=e98]: Hückelhoven
+            - generic [ref=e99]: Heinsberg
+            - generic [ref=e100]: Schwalmtal
+            - generic [ref=e101]: Grevenbroich
+            - generic [ref=e102]: Korschenbroich
+            - generic [ref=e103]: Viersen
+            - generic [ref=e104]: Nettetal
+            - generic [ref=e105]: Tönisvorst
+            - generic [ref=e106]: Kempen
+            - generic [ref=e107]: Krefeld
+        - generic [ref=e108]:
+          - img [ref=e109]
+          - generic [ref=e114]:
+            - generic [ref=e115]: Social Media
+            - generic [ref=e116]:
+              - link "Facebook" [ref=e117] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=100057182901562
+                - img [ref=e118]
+                - text: Facebook
+              - link "Instagram" [ref=e120] [cursor=pointer]:
+                - /url: https://www.instagram.com/zeisberg_arbeitsbuehnen/
+                - img [ref=e121]
+                - text: Instagram
+              - link "TikTok" [ref=e125] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@zeisberg_andre
+                - img [ref=e126]
+                - text: TikTok
+      - generic [ref=e128]:
+        - heading "Anfrage senden" [level=3] [ref=e129]
+        - paragraph [ref=e130]: Felder mit * sind Pflicht.
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e133]: Name *
+            - textbox "Name *" [ref=e134]
+          - generic [ref=e135]:
+            - generic [ref=e136]: E-Mail *
+            - textbox "E-Mail *" [ref=e137]
+          - generic [ref=e138]:
+            - generic [ref=e139]: Telefon
+            - textbox "Telefon" [ref=e140]
+          - generic [ref=e141]:
+            - generic [ref=e142]: Gewünschtes Gerät
+            - combobox "Gewünschtes Gerät" [ref=e143]:
+              - option "Ich bin mir noch unsicher" [selected]
+              - option "LKW-Arbeitsbühne"
+              - option "Raupenarbeitsbühne"
+              - option "Scherenarbeitsbühne"
+              - option "Teleskopmastbühne"
+              - option "Mietgerät für Bau & Garten"
+          - generic [ref=e144]:
+            - generic [ref=e145]: Von
+            - textbox "Von" [ref=e146]
+          - generic [ref=e147]:
+            - generic [ref=e148]: Bis
+            - textbox "Bis" [ref=e149]
+          - generic [ref=e150]:
+            - generic [ref=e151]: Nachricht
+            - textbox "Nachricht" [ref=e152]:
+              - /placeholder: Wie hoch musst du kommen? Wo soll die Bühne stehen?
+        - generic [ref=e153]:
+          - checkbox "Ich habe die Datenschutzerklärung gelesen und bin einverstanden. *" [ref=e154]
+          - generic [ref=e155]:
+            - text: Ich habe die
+            - link "Datenschutzerklärung" [ref=e156] [cursor=pointer]:
+              - /url: datenschutz.html
+            - text: gelesen und bin einverstanden. *
+        - button "Anfrage senden" [ref=e157] [cursor=pointer]:
+          - text: Anfrage senden
+          - img [ref=e158]
+        - alert
+  - generic [ref=e161]:
+    - heading "Anfahrt" [level=2] [ref=e162]
+    - paragraph [ref=e163]: Unser Betriebshof liegt im Industriegebiet Hardt, nahe der Autobahnen A52 und A61. Bitte vereinbare die Abholung vorher telefonisch.
+    - generic [ref=e164]:
+      - generic [ref=e166]:
+        - paragraph [ref=e167]: Karte von OpenStreetMap
+        - paragraph [ref=e168]:
+          - text: Beim Laden werden Daten an OpenStreetMap übertragen. Mehr dazu in der
+          - link "Datenschutzerklärung" [ref=e169] [cursor=pointer]:
+            - /url: datenschutz.html
+          - text: .
+        - button "Karte laden" [ref=e170] [cursor=pointer]
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - img [ref=e173]
+          - generic [ref=e176]:
+            - generic [ref=e177]: Betriebshof (Abholung)
+            - paragraph [ref=e178]:
+              - text: Tomphecke 20, Industriegebiet
+              - text: 41169 Mönchengladbach-Hardt
+            - link "Route in Google Maps planen →" [ref=e179] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=Tomphecke+20+41169+M%C3%B6nchengladbach
+            - link "Auf OpenStreetMap ansehen →" [ref=e180] [cursor=pointer]:
+              - /url: https://www.openstreetmap.org/?mlat=51.2095194&mlon=6.3312716#map=16/51.2095194/6.3312716
+        - generic [ref=e181]:
+          - img [ref=e182]
+          - generic [ref=e186]:
+            - generic [ref=e187]: Büro (Postanschrift)
+            - paragraph [ref=e188]:
+              - text: An der Nikolauskapelle 18
+              - text: 41169 Mönchengladbach
+  - contentinfo [ref=e189]:
+    - generic [ref=e190]:
+      - generic [ref=e191]:
+        - generic [ref=e192]:
+          - link "Zeisberg Arbeitsbühnenvermietung" [ref=e193] [cursor=pointer]:
+            - /url: index.html
+            - img "Zeisberg Arbeitsbühnenvermietung" [ref=e194]
+          - paragraph [ref=e195]: Arbeitsbühnen und Mietgeräte für Mönchengladbach und Umgebung. Seit 2011, für Gewerbe und Privat.
+          - generic "Social Media" [ref=e196]:
+            - link "Zeisberg auf Facebook" [ref=e197] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=100057182901562
+              - img [ref=e198]
+            - link "Zeisberg auf Instagram" [ref=e200] [cursor=pointer]:
+              - /url: https://www.instagram.com/zeisberg_arbeitsbuehnen/
+              - img [ref=e201]
+            - link "Zeisberg auf TikTok" [ref=e205] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@zeisberg_andre
+              - img [ref=e206]
+        - generic [ref=e208]:
+          - heading "Mieten" [level=4] [ref=e209]
+          - list [ref=e210]:
+            - listitem [ref=e211]:
+              - link "Arbeitsbühnen" [ref=e212] [cursor=pointer]:
+                - /url: arbeitsbuehnen.html
+            - listitem [ref=e213]:
+              - link "Mietgeräte für Bau & Garten" [ref=e214] [cursor=pointer]:
+                - /url: mietgeraete.html
+            - listitem [ref=e215]:
+              - link "Über uns" [ref=e216] [cursor=pointer]:
+                - /url: ueber-uns.html
+            - listitem [ref=e217]:
+              - link "Kontakt" [ref=e218] [cursor=pointer]:
+                - /url: kontakt.html
+        - generic [ref=e219]:
+          - heading "Service" [level=4] [ref=e220]
+          - list [ref=e221]:
+            - listitem [ref=e222]:
+              - link "Baustellenabsicherung" [ref=e223] [cursor=pointer]:
+                - /url: baustellenabsicherung.html
+            - listitem [ref=e224]:
+              - link "Bedienerschulung" [ref=e225] [cursor=pointer]:
+                - /url: bedienerschulung.html
+            - listitem [ref=e226]:
+              - link "Einweisung" [ref=e227] [cursor=pointer]:
+                - /url: einweisung.html
+            - listitem [ref=e228]:
+              - link "Prüfung von PSAgA" [ref=e229] [cursor=pointer]:
+                - /url: psaga-pruefung.html
+        - generic [ref=e230]:
+          - heading "Einsatzbeispiele" [level=4] [ref=e231]
+          - list [ref=e232]:
+            - listitem [ref=e233]:
+              - link "Für Handwerker" [ref=e234] [cursor=pointer]:
+                - /url: handwerker.html
+            - listitem [ref=e235]:
+              - link "Für Privatleute" [ref=e236] [cursor=pointer]:
+                - /url: privatleute.html
+            - listitem [ref=e237]:
+              - link "Baumfäller" [ref=e238] [cursor=pointer]:
+                - /url: baumfaeller.html
+            - listitem [ref=e239]:
+              - link "Dachdecker" [ref=e240] [cursor=pointer]:
+                - /url: dachdecker.html
+            - listitem [ref=e241]:
+              - link "Elektriker" [ref=e242] [cursor=pointer]:
+                - /url: elektriker.html
+            - listitem [ref=e243]:
+              - link "Fenster- und Rollladenbauer" [ref=e244] [cursor=pointer]:
+                - /url: fenster-rollladenbauer.html
+            - listitem [ref=e245]:
+              - link "Fugenversiegelung" [ref=e246] [cursor=pointer]:
+                - /url: fugenversiegelung.html
+        - generic [ref=e247]:
+          - heading "Kontakt" [level=4] [ref=e248]
+          - list [ref=e249]:
+            - listitem [ref=e250]:
+              - link "0177 9582309" [ref=e251] [cursor=pointer]:
+                - /url: tel:+491779582309
+            - listitem [ref=e252]:
+              - link "0174 1655526" [ref=e253] [cursor=pointer]:
+                - /url: tel:+491741655526
+            - listitem [ref=e254]:
+              - link "WhatsApp schreiben" [ref=e255] [cursor=pointer]:
+                - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+            - listitem [ref=e256]:
+              - link "info@zeisberg-arbeitsbuehnen.de" [ref=e257] [cursor=pointer]:
+                - /url: mailto:info@zeisberg-arbeitsbuehnen.de
+            - listitem [ref=e258]:
+              - text: Tomphecke 20
+              - text: 41169 Mönchengladbach-Hardt
+      - generic [ref=e259]:
+        - generic [ref=e260]:
+          - generic [ref=e261]: © 2026 Zeisberg Arbeitsbühnenvermietung
+          - generic [ref=e262]:
+            - text: "Webdesign & Local SEO:"
+            - link "burakterzi.de" [ref=e263] [cursor=pointer]:
+              - /url: https://burakterzi.de/
+        - navigation "Rechtliches" [ref=e264]:
+          - link "AGB / Mietbedingungen" [ref=e265] [cursor=pointer]:
+            - /url: agb.html
+          - link "Impressum" [ref=e266] [cursor=pointer]:
+            - /url: impressum.html
+          - link "Datenschutzerklärung" [ref=e267] [cursor=pointer]:
+            - /url: datenschutz.html
+  - link "Anfrage über WhatsApp senden" [ref=e268] [cursor=pointer]:
+    - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+    - img [ref=e269]
+    - generic [ref=e271]:
+      - generic [ref=e272]: Anfrage über
+      - text: WhatsApp
