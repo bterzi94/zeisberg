@@ -830,3 +830,6 @@ body.lb-open .wa{display:none}
 .kbox .social-k a{display:inline-flex;align-items:center;gap:8px;margin:0;padding:8px 14px;border-radius:100px;border:1.5px solid rgba(17,17,17,.15);font-size:15px;font-weight:700;color:var(--ink);transition:border-color .2s,color .2s}
 .kbox .social-k a:hover{border-color:var(--R);color:var(--Rt)}
 .kbox .social-k svg{width:18px;height:18px;color:var(--R);flex:none}
+
+/* Turnstile */
+.form .cf-turnstile{margin-top:18px;min-height:65px}

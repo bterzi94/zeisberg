@@ -1,0 +1,670 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Zeisberg Arbeitsbühnenvermietung" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - img "Zeisberg Arbeitsbühnenvermietung" [ref=e4]
+    - navigation "Hauptmenü" [ref=e5]:
+      - link "Startseite" [ref=e6] [cursor=pointer]:
+        - /url: index.html
+      - link "Über uns" [ref=e7] [cursor=pointer]:
+        - /url: ueber-uns.html
+      - link "Arbeitsbühnen" [ref=e8] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html
+      - link "Mietgeräte für Bau & Garten" [ref=e9] [cursor=pointer]:
+        - /url: mietgeraete.html
+      - button "Service" [ref=e11] [cursor=pointer]:
+        - text: Service
+        - img [ref=e12]
+      - button "Einsatzbeispiele" [ref=e15] [cursor=pointer]:
+        - text: Einsatzbeispiele
+        - img [ref=e16]
+      - link "Kontakt" [ref=e18] [cursor=pointer]:
+        - /url: kontakt.html
+    - link "0177 9582309" [ref=e19] [cursor=pointer]:
+      - /url: tel:+491779582309
+      - img [ref=e20]
+      - text: 0177 9582309
+  - generic [ref=e22]:
+    - img [ref=e24]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Arbeitsbühnen mieten in Mönchengladbach" [level=1] [ref=e30]:
+          - generic [ref=e32]: Arbeitsbühnen
+          - generic [ref=e34]: mieten in
+          - generic [ref=e36]: Mönchengladbach
+        - paragraph [ref=e37]: Gepflegte Bühnen, persönliche Einweisung und Bedienerschulung nach DGUV 308-008. Für Gewerbe und Privat.
+        - generic [ref=e38]:
+          - link "Jetzt anfragen" [ref=e39] [cursor=pointer]:
+            - /url: "#kontakt"
+          - link "Arbeitsbühnen ansehen" [ref=e40] [cursor=pointer]:
+            - /url: "#arbeitsbuehnen"
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - img [ref=e44]
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - generic [ref=e51]: 5,0
+                - generic [ref=e52]:
+                  - img [ref=e53]
+                  - img [ref=e55]
+                  - img [ref=e57]
+                  - img [ref=e59]
+                  - img [ref=e61]
+              - generic [ref=e63]: 41 Bewertungen
+          - img "PartnerLIFT Verbund" [ref=e65]
+      - generic [ref=e67]:
+        - img "Scherenarbeitsbühne fährt aus" [ref=e70]
+        - generic [ref=e141]:
+          - generic [ref=e143]: 0 m
+          - generic [ref=e146]: 2 m
+          - generic [ref=e149]: 4 m
+          - generic [ref=e152]: 6 m
+          - generic [ref=e155]: 8 m
+          - generic [ref=e158]: 10 m
+  - generic [ref=e161]:
+    - heading "Welche Arbeitsbühne brauchst du?" [level=2] [ref=e162]
+    - paragraph [ref=e163]: Such dir die Bühnenart aus und sieh dir alle Geräte mit Daten und Reichweiten an.
+    - generic [ref=e164]:
+      - link "LKW-Arbeitsbühnen Arbeitshöhe bis 30 m · 5 Geräte Geräte ansehen" [ref=e165] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html#lkw
+        - img [ref=e167]
+        - generic [ref=e176]: LKW-Arbeitsbühnen
+        - generic [ref=e177]: Arbeitshöhe bis 30 m · 5 Geräte
+        - generic [ref=e178]:
+          - text: Geräte ansehen
+          - img [ref=e179]
+      - link "Raupenarbeitsbühnen Arbeitshöhe bis 20 m · 2 Geräte Geräte ansehen" [ref=e181] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html#raupe
+        - img [ref=e183]
+        - generic [ref=e192]: Raupenarbeitsbühnen
+        - generic [ref=e193]: Arbeitshöhe bis 20 m · 2 Geräte
+        - generic [ref=e194]:
+          - text: Geräte ansehen
+          - img [ref=e195]
+      - link "Scherenarbeitsbühnen Arbeitshöhe bis 12 m · 6 Geräte Geräte ansehen" [ref=e197] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html#schere
+        - img [ref=e199]
+        - generic [ref=e206]: Scherenarbeitsbühnen
+        - generic [ref=e207]: Arbeitshöhe bis 12 m · 6 Geräte
+        - generic [ref=e208]:
+          - text: Geräte ansehen
+          - img [ref=e209]
+      - link "Teleskopmastbühne Arbeitshöhe bis 10 m · 1 Gerät Geräte ansehen" [ref=e211] [cursor=pointer]:
+        - /url: arbeitsbuehnen.html#teleskopmast
+        - img [ref=e213]
+        - generic [ref=e222]: Teleskopmastbühne
+        - generic [ref=e223]: Arbeitshöhe bis 10 m · 1 Gerät
+        - generic [ref=e224]:
+          - text: Geräte ansehen
+          - img [ref=e225]
+    - paragraph [ref=e227]: Auf Anfrage organisieren wir dir nahezu jede verfügbare Arbeitsbühne.
+    - generic [ref=e228]:
+      - generic [ref=e229]: "Außerdem vermieten wir weitere Geräte für Bau & Garten, zum Beispiel:"
+      - link "Häcksler" [ref=e230] [cursor=pointer]:
+        - /url: mietgeraete.html#haecksler
+        - img [ref=e232]
+        - text: Häcksler
+      - link "Minibagger" [ref=e238] [cursor=pointer]:
+        - /url: mietgeraete.html#minibagger
+        - img [ref=e240]
+        - text: Minibagger
+      - link "Bautrockner" [ref=e246] [cursor=pointer]:
+        - /url: mietgeraete.html#bautrockner
+        - img [ref=e248]
+        - text: Bautrockner
+  - generic [ref=e256]:
+    - generic [ref=e257]:
+      - img "Zwei rote LKW-Arbeitsbühnen von Zeisberg auf dem Betriebshof" [ref=e258]
+      - generic [ref=e259]: Seit 2011
+    - generic [ref=e260]:
+      - generic [ref=e261]:
+        - heading "Warum bei Zeisberg mieten?" [level=2] [ref=e262]
+        - paragraph [ref=e263]: "Familienbetrieb aus Hardt: persönlich, fair und mit Geräten, auf die du dich verlassen kannst."
+        - link "Jetzt anfragen" [ref=e265] [cursor=pointer]:
+          - /url: "#kontakt"
+      - list [ref=e266]:
+        - listitem [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]: Persönliche, kompetente Beratung
+            - text: Wir hören zu und empfehlen dir die Bühne, die zu deinem Einsatz passt.
+        - listitem [ref=e270]:
+          - generic [ref=e271]:
+            - generic [ref=e272]: Erfahrung seit 2011
+            - text: Seit über zehn Jahren vermieten wir Arbeitsbühnen in Mönchengladbach und Umgebung.
+        - listitem [ref=e273]:
+          - generic [ref=e274]:
+            - generic [ref=e275]: Gepflegt und regelmäßig gewartet
+            - text: Alle Geräte werden fachgerecht gewartet und sind in einem gepflegten Zustand.
+        - listitem [ref=e276]:
+          - generic [ref=e277]:
+            - generic [ref=e278]: Für Gewerbe und Privat
+            - text: "Ob Handwerksbetrieb oder Hausbesitzer: Bei uns bist du richtig."
+        - listitem [ref=e279]:
+          - generic [ref=e280]:
+            - generic [ref=e281]: Ausführliche Einweisung
+            - text: Du bekommst eine persönliche Einweisung in die Bedienung, bevor du loslegst.
+        - listitem [ref=e282]:
+          - generic [ref=e283]:
+            - generic [ref=e284]: Lieferung und Abholung
+            - text: Auf Wunsch liefern wir die Bühne zu dir und holen sie wieder ab.
+  - generic [ref=e286]:
+    - heading "In vier Schritten zur Bühne" [level=2] [ref=e287]
+    - paragraph [ref=e288]: "Von der Anfrage bis zum Einsatz: einfach und ohne Papierkram-Chaos."
+    - list [ref=e289]:
+      - listitem [ref=e290]:
+        - generic [ref=e291]: "1"
+        - img [ref=e293]
+        - heading "Anfragen" [level=3] [ref=e295]
+        - paragraph [ref=e296]: Ruf an oder schreib uns kurz, wofür du die Bühne brauchst und wann.
+      - listitem [ref=e297]:
+        - generic [ref=e298]: "2"
+        - img [ref=e300]
+        - heading "Beratung" [level=3] [ref=e303]
+        - paragraph [ref=e304]: Wir empfehlen dir die passende Bühne für Höhe, Untergrund und Einsatzort.
+      - listitem [ref=e305]:
+        - generic [ref=e306]: "3"
+        - img [ref=e308]
+        - heading "Abholen oder liefern lassen" [level=3] [ref=e312]
+        - paragraph [ref=e313]: Du holst die Bühne bei uns in Hardt ab oder wir bringen sie zu dir.
+      - listitem [ref=e314]:
+        - generic [ref=e315]: "4"
+        - img [ref=e317]
+        - heading "Einweisung und los" [level=3] [ref=e320]
+        - paragraph [ref=e321]: Wir weisen dich in die Bedienung ein. Dann kannst du loslegen.
+    - generic [ref=e322]:
+      - link "Jetzt anfragen" [ref=e323] [cursor=pointer]:
+        - /url: "#kontakt"
+        - text: Jetzt anfragen
+        - img [ref=e324]
+      - link "0177 9582309" [ref=e326] [cursor=pointer]:
+        - /url: tel:+491779582309
+        - img [ref=e327]
+        - text: 0177 9582309
+  - generic [ref=e330]:
+    - heading "Mehr als nur Vermietung" [level=2] [ref=e331]
+    - paragraph [ref=e332]: Wir helfen dir, sicher und rechtssicher zu arbeiten, nicht nur mit der passenden Bühne.
+    - generic [ref=e333]:
+      - 'link "Baustellenabsicherung Sicher arbeiten im Straßenraum: Wir sichern deine Baustelle ab. Mehr erfahren" [ref=e334] [cursor=pointer]':
+        - /url: baustellenabsicherung.html
+        - img [ref=e336]
+        - heading "Baustellenabsicherung" [level=3] [ref=e339]
+        - paragraph [ref=e340]: "Sicher arbeiten im Straßenraum: Wir sichern deine Baustelle ab."
+        - generic [ref=e341]:
+          - text: Mehr erfahren
+          - img [ref=e342]
+      - 'link "Bedienerschulung Qualifiziert bedienen: Schulung für Arbeitsbühnen nach DGUV 308-008. Mehr erfahren" [ref=e344] [cursor=pointer]':
+        - /url: bedienerschulung.html
+        - img [ref=e346]
+        - heading "Bedienerschulung" [level=3] [ref=e349]
+        - paragraph [ref=e350]: "Qualifiziert bedienen: Schulung für Arbeitsbühnen nach DGUV 308-008."
+        - generic [ref=e351]:
+          - text: Mehr erfahren
+          - img [ref=e352]
+      - link "Einweisung Persönliche Einweisung in dein Mietgerät, bevor du startest. Mehr erfahren" [ref=e354] [cursor=pointer]:
+        - /url: einweisung.html
+        - img [ref=e356]
+        - heading "Einweisung" [level=3] [ref=e360]
+        - paragraph [ref=e361]: Persönliche Einweisung in dein Mietgerät, bevor du startest.
+        - generic [ref=e362]:
+          - text: Mehr erfahren
+          - img [ref=e363]
+      - link "Prüfung von PSAgA Prüfung deiner persönlichen Schutzausrüstung gegen Absturz. Mehr erfahren" [ref=e365] [cursor=pointer]:
+        - /url: psaga-pruefung.html
+        - img [ref=e367]
+        - heading "Prüfung von PSAgA" [level=3] [ref=e370]
+        - paragraph [ref=e371]: Prüfung deiner persönlichen Schutzausrüstung gegen Absturz.
+        - generic [ref=e372]:
+          - text: Mehr erfahren
+          - img [ref=e373]
+  - generic [ref=e376]:
+    - heading "Für Profis und für zu Hause" [level=2] [ref=e377]
+    - paragraph [ref=e378]: "Egal, ob du täglich in der Höhe arbeitest oder einmal im Jahr: Wir haben die passende Bühne."
+    - generic [ref=e379]:
+      - article [ref=e380]:
+        - img "Rote LKW-Arbeitsbühne im Einsatz an einer Fassade" [ref=e382]
+        - generic [ref=e383]:
+          - generic [ref=e384]:
+            - heading "Für Handwerker" [level=3] [ref=e385]
+            - img [ref=e386]
+          - paragraph [ref=e388]: "Schneller und flexibler als ein Gerüst: Such dein Gewerk aus und sieh, welche Bühne dazu passt."
+          - generic [ref=e389]:
+            - link "Baumfäller" [ref=e390] [cursor=pointer]:
+              - /url: baumfaeller.html
+            - link "Dachdecker" [ref=e391] [cursor=pointer]:
+              - /url: dachdecker.html
+            - link "Elektriker" [ref=e392] [cursor=pointer]:
+              - /url: elektriker.html
+            - link "Fenster- und Rollladenbauer" [ref=e393] [cursor=pointer]:
+              - /url: fenster-rollladenbauer.html
+            - link "Fugenversiegelung" [ref=e394] [cursor=pointer]:
+              - /url: fugenversiegelung.html
+            - link "Gebäudereiniger" [ref=e395] [cursor=pointer]:
+              - /url: gebaeudereiniger.html
+            - link "Malerbetriebe" [ref=e396] [cursor=pointer]:
+              - /url: malerbetriebe.html
+            - link "Werbetechniker" [ref=e397] [cursor=pointer]:
+              - /url: werbetechniker.html
+            - link "Sonstige Gewerke" [ref=e398] [cursor=pointer]:
+              - /url: sonstige-gewerke.html
+          - link "Alle Gewerke ansehen" [ref=e399] [cursor=pointer]:
+            - /url: handwerker.html
+      - article [ref=e400]:
+        - img "Raupenarbeitsbühne vor einem Wohnhaus" [ref=e402]
+        - generic [ref=e403]:
+          - generic [ref=e404]:
+            - heading "Für Privatleute" [level=3] [ref=e405]
+            - img [ref=e406]
+          - paragraph [ref=e410]: Du brauchst die Bühne nur einmal? Kein Problem. Wir beraten dich und weisen dich ein.
+          - list [ref=e411]:
+            - listitem [ref=e412]: Hecke und Baum schneiden
+            - listitem [ref=e413]: Dach, Rinne und Fassade
+            - listitem [ref=e414]: Fenster und Rollläden
+            - listitem [ref=e415]: Streichen in der Höhe
+          - link "Typische Einsätze ansehen" [ref=e416] [cursor=pointer]:
+            - /url: privatleute.html
+  - generic [ref=e418]:
+    - generic [ref=e419]:
+      - generic [ref=e420]:
+        - heading "Das sagen unsere Kunden" [level=2] [ref=e421]
+        - generic [ref=e422]:
+          - generic [ref=e423]: 5,0
+          - generic [ref=e424]:
+            - generic [ref=e425]:
+              - img [ref=e426]
+              - img [ref=e428]
+              - img [ref=e430]
+              - img [ref=e432]
+              - img [ref=e434]
+            - generic [ref=e436]: 41 Google-Bewertungen
+      - link "Alle Bewertungen auf Google" [ref=e437] [cursor=pointer]:
+        - /url: https://www.google.com/search?q=Zeisberg+Arbeitsb%C3%BChnenvermietung+M%C3%B6nchengladbach
+        - img [ref=e438]
+        - text: Alle Bewertungen auf Google
+    - generic [ref=e443]:
+      - region "Kundenbewertungen" [ref=e444]:
+        - figure "S Salva D. Google-Bewertung" [ref=e445]:
+          - generic [ref=e446]:
+            - img [ref=e447]
+            - img [ref=e449]
+            - img [ref=e451]
+            - img [ref=e453]
+            - img [ref=e455]
+          - blockquote [ref=e457]: Ich bin absolut zufrieden mit der Firma Zeisberg Arbeitsbühnenvermietung! Der gesamte Ablauf – von der Beratung bis zur Rückgabe – war professionell, freundlich und zuverlässig. Die Mitarbeiter sind sehr kompetent und haben mir genau das passende Gerät für mein Projekt empfohlen. Auch die Einweisung war klar und hilfreich.
+          - generic [ref=e458]:
+            - generic [ref=e459]: S
+            - generic [ref=e460]: Salva D.
+            - generic [ref=e461]: Google-Bewertung
+        - figure "J Jakob W. Google-Bewertung" [ref=e462]:
+          - generic [ref=e463]:
+            - img [ref=e464]
+            - img [ref=e466]
+            - img [ref=e468]
+            - img [ref=e470]
+            - img [ref=e472]
+          - blockquote [ref=e474]: Super nettes und sympathisches Familienunternehmen. Vermietung ging schnell und Kundenservice war super. Beim nächsten großen Projekt auf jeden Fall wieder!
+          - generic [ref=e475]:
+            - generic [ref=e476]: J
+            - generic [ref=e477]: Jakob W.
+            - generic [ref=e478]: Google-Bewertung
+        - figure "A Arne U. Google-Bewertung" [ref=e479]:
+          - generic [ref=e480]:
+            - img [ref=e481]
+            - img [ref=e483]
+            - img [ref=e485]
+            - img [ref=e487]
+            - img [ref=e489]
+          - blockquote [ref=e491]: Wir von UPHOFF ARBEITSBÜHNEN können die Zeisberg Arbeitsbühnenvermietung wiederholt als freundlichen und kompetenten Geschäftspartner voll und ganz empfehlen.
+          - generic [ref=e492]:
+            - generic [ref=e493]: A
+            - generic [ref=e494]: Arne U.
+            - generic [ref=e495]: Google-Bewertung
+        - figure "U Udo D. Google-Bewertung" [ref=e496]:
+          - generic [ref=e497]:
+            - img [ref=e498]
+            - img [ref=e500]
+            - img [ref=e502]
+            - img [ref=e504]
+            - img [ref=e506]
+          - blockquote [ref=e508]: Sehr freundliche, kompetente und sicherheitsorientierte Beratung. Sehr guter Maschinenpark, einfacher Mietvorgang. Wirklich top.
+          - generic [ref=e509]:
+            - generic [ref=e510]: U
+            - generic [ref=e511]: Udo D.
+            - generic [ref=e512]: Google-Bewertung
+        - figure "J Jörg F. Google-Bewertung" [ref=e513]:
+          - generic [ref=e514]:
+            - img [ref=e515]
+            - img [ref=e517]
+            - img [ref=e519]
+            - img [ref=e521]
+            - img [ref=e523]
+          - blockquote [ref=e525]: Absolut top! Mehrfach Bagger, Kettenbühnen und Arbeitsbühnen für die Firma gemietet. Immer freundlich und fair!
+          - generic [ref=e526]:
+            - generic [ref=e527]: J
+            - generic [ref=e528]: Jörg F.
+            - generic [ref=e529]: Google-Bewertung
+        - figure "R Ralf M. Google-Bewertung" [ref=e530]:
+          - generic [ref=e531]:
+            - img [ref=e532]
+            - img [ref=e534]
+            - img [ref=e536]
+            - img [ref=e538]
+            - img [ref=e540]
+          - blockquote [ref=e542]: Nettes Team, gute Maschine, fairer Preis.
+          - generic [ref=e543]:
+            - generic [ref=e544]: R
+            - generic [ref=e545]: Ralf M.
+            - generic [ref=e546]: Google-Bewertung
+        - figure "J Jan T. Google-Bewertung" [ref=e547]:
+          - generic [ref=e548]:
+            - img [ref=e549]
+            - img [ref=e551]
+            - img [ref=e553]
+            - img [ref=e555]
+            - img [ref=e557]
+          - blockquote [ref=e559]: Bin immer wieder froh, dort gelandet zu sein. Brauche für mein Gewerbe die unterschiedlichsten Maschinen. Immer nett, kompetent und zuverlässig!
+          - generic [ref=e560]:
+            - generic [ref=e561]: J
+            - generic [ref=e562]: Jan T.
+            - generic [ref=e563]: Google-Bewertung
+        - figure "G Günter K. Google-Bewertung" [ref=e564]:
+          - generic [ref=e565]:
+            - img [ref=e566]
+            - img [ref=e568]
+            - img [ref=e570]
+            - img [ref=e572]
+            - img [ref=e574]
+          - blockquote [ref=e576]: Netter, freundlicher Kontakt mit ausführlicher Einweisung. Gutes Preis-Leistungs-Verhältnis.
+          - generic [ref=e577]:
+            - generic [ref=e578]: G
+            - generic [ref=e579]: Günter K.
+            - generic [ref=e580]: Google-Bewertung
+      - generic [ref=e581]:
+        - generic [ref=e582]: 1–3 von 8
+        - button "Vorherige Bewertungen" [disabled] [ref=e583]:
+          - img [ref=e584]
+        - button "Nächste Bewertungen" [ref=e586] [cursor=pointer]:
+          - img [ref=e587]
+  - generic [ref=e590]:
+    - generic [ref=e591]:
+      - img "PartnerLIFT" [ref=e593]
+      - heading "Stark vernetzt mit PartnerLIFT" [level=2] [ref=e594]
+      - paragraph [ref=e595]: Als Partner im PartnerLIFT-Vermietnetzwerk greifen wir auf einen gemeinsamen Gerätepool zu. So steht für nahezu jeden Einsatz das passende Gerät bereit, flexibel, zuverlässig und deutschlandweit.
+      - list [ref=e596]:
+        - listitem [ref=e597]:
+          - img [ref=e598]
+          - text: Hohe Verfügbarkeit in Deutschland und Europa
+        - listitem [ref=e600]:
+          - img [ref=e601]
+          - text: Große Auswahl an Arbeitsbühnen, Baumaschinen, Kranen und Staplern
+        - listitem [ref=e603]:
+          - img [ref=e604]
+          - text: Flexibel und zuverlässig für nahezu jeden Einsatz
+    - generic [ref=e606]:
+      - 'img "Vernetzung: Zeisberg im PartnerLIFT-Netzwerk mit über 150 Mietstationen" [ref=e607]':
+        - generic [ref=e687]: Zeisberg
+      - generic [ref=e688]:
+        - generic [ref=e689]:
+          - generic [ref=e690]: 150+
+          - generic [ref=e691]: Mietstationen
+        - generic [ref=e692]:
+          - generic [ref=e693]: 15.000+
+          - generic [ref=e694]: Mietgeräte
+        - generic [ref=e695]:
+          - generic [ref=e696]: DE & EU
+          - generic [ref=e697]: Verfügbarkeit
+  - generic [ref=e699]:
+    - generic [ref=e700]:
+      - heading "Häufige Fragen" [level=2] [ref=e701]
+      - paragraph [ref=e702]: Die wichtigsten Antworten rund um die Miete einer Arbeitsbühne.
+      - generic [ref=e703]:
+        - generic [ref=e704]: Deine Frage ist nicht dabei?
+        - paragraph [ref=e705]: Ruf uns einfach an. Wir beraten dich persönlich.
+        - link "0177 9582309" [ref=e706] [cursor=pointer]:
+          - /url: tel:+491779582309
+          - img [ref=e707]
+          - text: 0177 9582309
+    - generic [ref=e709]:
+      - group [ref=e710]:
+        - generic "Vermietet ihr an Privatleute oder nur an Firmen?" [ref=e711] [cursor=pointer]: Vermietet ihr an Privatleute oder nur an Firmen?
+      - group [ref=e713]:
+        - generic "Wie finde ich die passende Arbeitsbühne?" [ref=e714] [cursor=pointer]: Wie finde ich die passende Arbeitsbühne?
+      - group [ref=e716]:
+        - generic "Bekomme ich eine Einweisung?" [ref=e717] [cursor=pointer]: Bekomme ich eine Einweisung?
+      - group [ref=e719]:
+        - generic "Könnt ihr die Bühne liefern und abholen?" [ref=e720] [cursor=pointer]: Könnt ihr die Bühne liefern und abholen?
+      - group [ref=e722]:
+        - generic "Was kostet die Miete?" [ref=e723] [cursor=pointer]: Was kostet die Miete?
+      - group [ref=e725]:
+        - generic "In welchen Orten seid ihr unterwegs?" [ref=e726] [cursor=pointer]: In welchen Orten seid ihr unterwegs?
+      - group [ref=e728]:
+        - generic "Was, wenn du ein Gerät brauchst, das bei euch nicht steht?" [ref=e729] [cursor=pointer]: Was, wenn du ein Gerät brauchst, das bei euch nicht steht?
+  - generic [ref=e732]:
+    - heading "Schreib uns oder ruf an" [level=2] [ref=e733]
+    - paragraph [ref=e734]: Sag uns kurz, was du vorhast. Wir melden uns schnell bei dir mit der passenden Bühne.
+    - generic [ref=e735]:
+      - generic [ref=e736]:
+        - generic [ref=e737]:
+          - img [ref=e738]
+          - generic [ref=e740]:
+            - generic [ref=e741]: Telefon
+            - link "0177 9582309" [ref=e742] [cursor=pointer]:
+              - /url: tel:+491779582309
+            - link "0174 1655526" [ref=e743] [cursor=pointer]:
+              - /url: tel:+491741655526
+        - generic [ref=e744]:
+          - img [ref=e745]
+          - generic [ref=e747]:
+            - generic [ref=e748]: WhatsApp
+            - link "Nachricht schreiben" [ref=e749] [cursor=pointer]:
+              - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+            - generic [ref=e750]: Schreib uns kurz, was du brauchst. Wir melden uns bei dir.
+        - generic [ref=e751]:
+          - img [ref=e752]
+          - generic [ref=e755]:
+            - generic [ref=e756]: E-Mail
+            - link "info@zeisberg-arbeitsbuehnen.de" [ref=e757] [cursor=pointer]:
+              - /url: mailto:info@zeisberg-arbeitsbuehnen.de
+        - generic [ref=e758]:
+          - img [ref=e759]
+          - generic [ref=e762]:
+            - generic [ref=e763]: Betriebshof (Abholung)
+            - paragraph [ref=e764]:
+              - text: Tomphecke 20, Industriegebiet
+              - text: 41169 Mönchengladbach-Hardt
+            - link "Route planen →" [ref=e765] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=Tomphecke+20+41169+M%C3%B6nchengladbach
+        - generic [ref=e766]:
+          - img [ref=e767]
+          - generic [ref=e771]:
+            - generic [ref=e772]: Büro
+            - paragraph [ref=e773]:
+              - text: An der Nikolauskapelle 18
+              - text: 41169 Mönchengladbach
+        - generic [ref=e774]:
+          - paragraph [ref=e775]: "Wir sind für dich unterwegs in:"
+          - generic [ref=e776]:
+            - generic [ref=e777]: Mönchengladbach
+            - generic [ref=e778]: Niederkrüchten
+            - generic [ref=e779]: Brüggen
+            - generic [ref=e780]: Wegberg
+            - generic [ref=e781]: Erkelenz
+            - generic [ref=e782]: Hückelhoven
+            - generic [ref=e783]: Heinsberg
+            - generic [ref=e784]: Schwalmtal
+            - generic [ref=e785]: Grevenbroich
+            - generic [ref=e786]: Korschenbroich
+            - generic [ref=e787]: Viersen
+            - generic [ref=e788]: Nettetal
+            - generic [ref=e789]: Tönisvorst
+            - generic [ref=e790]: Kempen
+            - generic [ref=e791]: Krefeld
+        - generic [ref=e792]:
+          - img [ref=e793]
+          - generic [ref=e798]:
+            - generic [ref=e799]: Social Media
+            - generic [ref=e800]:
+              - link "Facebook" [ref=e801] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=100057182901562
+                - img [ref=e802]
+                - text: Facebook
+              - link "Instagram" [ref=e804] [cursor=pointer]:
+                - /url: https://www.instagram.com/zeisberg_arbeitsbuehnen/
+                - img [ref=e805]
+                - text: Instagram
+              - link "TikTok" [ref=e809] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@zeisberg_andre
+                - img [ref=e810]
+                - text: TikTok
+      - generic [ref=e812]:
+        - heading "Anfrage senden" [level=3] [ref=e813]
+        - paragraph [ref=e814]: Felder mit * sind Pflicht.
+        - generic [ref=e815]:
+          - generic [ref=e816]:
+            - generic [ref=e817]: Name *
+            - textbox "Name *" [ref=e818]
+          - generic [ref=e819]:
+            - generic [ref=e820]: E-Mail *
+            - textbox "E-Mail *" [ref=e821]
+          - generic [ref=e822]:
+            - generic [ref=e823]: Telefon
+            - textbox "Telefon" [ref=e824]
+          - generic [ref=e825]:
+            - generic [ref=e826]: Gewünschtes Gerät
+            - combobox "Gewünschtes Gerät" [ref=e827]:
+              - option "Ich bin mir noch unsicher" [selected]
+              - option "LKW-Arbeitsbühne"
+              - option "Raupenarbeitsbühne"
+              - option "Scherenarbeitsbühne"
+              - option "Teleskopmastbühne"
+              - option "Mietgerät für Bau & Garten"
+          - generic [ref=e828]:
+            - generic [ref=e829]: Von
+            - textbox "Von" [ref=e830]
+          - generic [ref=e831]:
+            - generic [ref=e832]: Bis
+            - textbox "Bis" [ref=e833]
+          - generic [ref=e834]:
+            - generic [ref=e835]: Nachricht
+            - textbox "Nachricht" [ref=e836]:
+              - /placeholder: Wie hoch musst du kommen? Wo soll die Bühne stehen?
+        - generic [ref=e837]:
+          - checkbox "Ich habe die Datenschutzerklärung gelesen und bin einverstanden. *" [ref=e838]
+          - generic [ref=e839]:
+            - text: Ich habe die
+            - link "Datenschutzerklärung" [ref=e840] [cursor=pointer]:
+              - /url: datenschutz.html
+            - text: gelesen und bin einverstanden. *
+        - button "Anfrage senden" [ref=e841] [cursor=pointer]:
+          - text: Anfrage senden
+          - img [ref=e842]
+        - alert
+  - contentinfo [ref=e844]:
+    - generic [ref=e845]:
+      - generic [ref=e846]:
+        - generic [ref=e847]:
+          - link "Zeisberg Arbeitsbühnenvermietung" [ref=e848] [cursor=pointer]:
+            - /url: index.html
+            - img "Zeisberg Arbeitsbühnenvermietung" [ref=e849]
+          - paragraph [ref=e850]: Arbeitsbühnen und Mietgeräte für Mönchengladbach und Umgebung. Seit 2011, für Gewerbe und Privat.
+          - generic "Social Media" [ref=e851]:
+            - link "Zeisberg auf Facebook" [ref=e852] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=100057182901562
+              - img [ref=e853]
+            - link "Zeisberg auf Instagram" [ref=e855] [cursor=pointer]:
+              - /url: https://www.instagram.com/zeisberg_arbeitsbuehnen/
+              - img [ref=e856]
+            - link "Zeisberg auf TikTok" [ref=e860] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@zeisberg_andre
+              - img [ref=e861]
+        - generic [ref=e863]:
+          - heading "Mieten" [level=4] [ref=e864]
+          - list [ref=e865]:
+            - listitem [ref=e866]:
+              - link "Arbeitsbühnen" [ref=e867] [cursor=pointer]:
+                - /url: arbeitsbuehnen.html
+            - listitem [ref=e868]:
+              - link "Mietgeräte für Bau & Garten" [ref=e869] [cursor=pointer]:
+                - /url: mietgeraete.html
+            - listitem [ref=e870]:
+              - link "Über uns" [ref=e871] [cursor=pointer]:
+                - /url: ueber-uns.html
+            - listitem [ref=e872]:
+              - link "Kontakt" [ref=e873] [cursor=pointer]:
+                - /url: kontakt.html
+        - generic [ref=e874]:
+          - heading "Service" [level=4] [ref=e875]
+          - list [ref=e876]:
+            - listitem [ref=e877]:
+              - link "Baustellenabsicherung" [ref=e878] [cursor=pointer]:
+                - /url: baustellenabsicherung.html
+            - listitem [ref=e879]:
+              - link "Bedienerschulung" [ref=e880] [cursor=pointer]:
+                - /url: bedienerschulung.html
+            - listitem [ref=e881]:
+              - link "Einweisung" [ref=e882] [cursor=pointer]:
+                - /url: einweisung.html
+            - listitem [ref=e883]:
+              - link "Prüfung von PSAgA" [ref=e884] [cursor=pointer]:
+                - /url: psaga-pruefung.html
+        - generic [ref=e885]:
+          - heading "Einsatzbeispiele" [level=4] [ref=e886]
+          - list [ref=e887]:
+            - listitem [ref=e888]:
+              - link "Für Handwerker" [ref=e889] [cursor=pointer]:
+                - /url: handwerker.html
+            - listitem [ref=e890]:
+              - link "Für Privatleute" [ref=e891] [cursor=pointer]:
+                - /url: privatleute.html
+            - listitem [ref=e892]:
+              - link "Baumfäller" [ref=e893] [cursor=pointer]:
+                - /url: baumfaeller.html
+            - listitem [ref=e894]:
+              - link "Dachdecker" [ref=e895] [cursor=pointer]:
+                - /url: dachdecker.html
+            - listitem [ref=e896]:
+              - link "Elektriker" [ref=e897] [cursor=pointer]:
+                - /url: elektriker.html
+            - listitem [ref=e898]:
+              - link "Fenster- und Rollladenbauer" [ref=e899] [cursor=pointer]:
+                - /url: fenster-rollladenbauer.html
+            - listitem [ref=e900]:
+              - link "Fugenversiegelung" [ref=e901] [cursor=pointer]:
+                - /url: fugenversiegelung.html
+        - generic [ref=e902]:
+          - heading "Kontakt" [level=4] [ref=e903]
+          - list [ref=e904]:
+            - listitem [ref=e905]:
+              - link "0177 9582309" [ref=e906] [cursor=pointer]:
+                - /url: tel:+491779582309
+            - listitem [ref=e907]:
+              - link "0174 1655526" [ref=e908] [cursor=pointer]:
+                - /url: tel:+491741655526
+            - listitem [ref=e909]:
+              - link "WhatsApp schreiben" [ref=e910] [cursor=pointer]:
+                - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+            - listitem [ref=e911]:
+              - link "info@zeisberg-arbeitsbuehnen.de" [ref=e912] [cursor=pointer]:
+                - /url: mailto:info@zeisberg-arbeitsbuehnen.de
+            - listitem [ref=e913]:
+              - text: Tomphecke 20
+              - text: 41169 Mönchengladbach-Hardt
+      - generic [ref=e914]:
+        - generic [ref=e915]:
+          - generic [ref=e916]: © 2026 Zeisberg Arbeitsbühnenvermietung
+          - generic [ref=e917]:
+            - text: "Webdesign & Local SEO:"
+            - link "burakterzi.de" [ref=e918] [cursor=pointer]:
+              - /url: https://burakterzi.de/
+        - navigation "Rechtliches" [ref=e919]:
+          - link "AGB / Mietbedingungen" [ref=e920] [cursor=pointer]:
+            - /url: agb.html
+          - link "Impressum" [ref=e921] [cursor=pointer]:
+            - /url: impressum.html
+          - link "Datenschutzerklärung" [ref=e922] [cursor=pointer]:
+            - /url: datenschutz.html
+  - link "Anfrage über WhatsApp senden" [ref=e923] [cursor=pointer]:
+    - /url: https://wa.me/491779582309?text=Hallo%2C%20ich%20habe%20eine%20Anfrage%20zu%20einer%20Arbeitsb%C3%BChne.
+    - img [ref=e924]
+    - generic [ref=e926]:
+      - generic [ref=e927]: Anfrage über
+      - text: WhatsApp

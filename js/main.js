@@ -102,9 +102,11 @@ $$('.dthumbs button').forEach(function(b){
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('f-mail'))){say('Bitte gib eine gültige E-Mail-Adresse an.');return;}
     if(!document.getElementById('f-ds').checked){say('Bitte stimme der Datenschutzerklärung zu.');return;}
     var data={};new FormData(f).forEach(function(val,key){data[key]=val;});
+    if(!data['cf-turnstile-response']){say('Bitte warte kurz, bis die Sicherheitsprüfung über dem Button abgeschlossen ist, und sende dann erneut.');return;}
     btn.disabled=true;btn.textContent='Wird gesendet …';say('',true);
     fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .then(function(r){if(!r.ok)throw new Error(r.status);
+      .then(function(r){if(window.turnstile)try{turnstile.reset(f.querySelector('.cf-turnstile'));}catch(e){}
+        if(!r.ok)throw new Error(r.status);
         f.reset();say('Danke, deine Anfrage ist angekommen. Wir melden uns schnell bei dir.',true);})
       .catch(function(){say('Das hat leider nicht geklappt. Ruf uns bitte an: 0177 9582309 oder schreib an info@zeisberg-arbeitsbuehnen.de.');})
       .then(function(){btn.disabled=false;btn.innerHTML=label;});
