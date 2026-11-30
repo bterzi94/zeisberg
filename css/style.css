@@ -61,7 +61,7 @@ h1 .ln:nth-child(3)>span{animation-delay:.39s;color:#e8291f}
 .disc{position:absolute;left:50%;top:48%;width:127%;aspect-ratio:1;border-radius:50%;background:rgba(17,17,17,.045);transform:translate(-50%,-50%);z-index:0;animation:popc 1.2s cubic-bezier(.2,.8,.2,1) both}
 .ring{position:absolute;left:50%;top:48%;width:155%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(17,17,17,.15);transform:translate(-50%,-50%);z-index:0;animation:popc 1.4s .1s cubic-bezier(.2,.8,.2,1) both}
 .panelwrap{position:absolute;left:-28%;right:-28%;top:30.3%;bottom:3.7%;z-index:1;filter:drop-shadow(0 30px 38px rgba(0,0,0,.26));animation:pop 1.2s .1s cubic-bezier(.2,.8,.2,1) both}
-.panel{position:absolute;inset:0;border-radius:clamp(20px,2.5vw,36px);background:url(../img/bg-clean.jpg) 55% 62%/cover;}
+.panel{position:absolute;inset:0;border-radius:clamp(20px,2.5vw,36px);background:url(../img/bg-clean.webp) 55% 62%/cover;}
 .lift{position:absolute;inset:0;z-index:2}
 .ruler{position:absolute;top:0;bottom:0;left:calc(128% - 70px);width:56px;z-index:2;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px rgba(255,255,255,.9));animation:fadeIn 1s .4s ease both}
 .ruler::before{content:"";position:absolute;right:0;top:0;bottom:0;width:2px;background:rgba(17,17,17,.6)}
@@ -375,7 +375,7 @@ body{font-family:'Barlow',sans-serif;color:var(--ink)}
 /* Hero: weiß, mit schrägen roten Flächen hinter der Bühne */
 .hero{background:#fff;isolation:isolate;min-height:calc(100vh - var(--nh));min-height:calc(100svh - var(--nh))}
 .sec{position:relative;scroll-margin-top:0}
-.hero-bg{position:absolute;inset:0;z-index:0;background:url(../img/bg-clean.jpg) 62% 100%/cover no-repeat}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url(../img/bg-clean.webp) 62% 100%/cover no-repeat;background-image:image-set(url(../img/bg-clean.avif) type("image/avif"),url(../img/bg-clean.webp) type("image/webp"))}
 .hero-bg svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .disc,.ring{display:none}
 .panelwrap{display:none}
@@ -394,7 +394,7 @@ h1 .ln:nth-child(3)>span{color:var(--R)}
   h1{font-size:min(72px,12cqw)}
   .hero-bg{background:none}.hero-bg svg{display:none}
   .stagecol{position:relative}
-  .stagecol::before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;margin-left:-50vw;top:30.3%;bottom:-34px;background:url(../img/bg-clean.jpg) 55% 100%/cover no-repeat;clip-path:polygon(0 clamp(30px,9vw,70px),100% 0,100% 100%,0 100%)}
+  .stagecol::before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;margin-left:-50vw;top:30.3%;bottom:-34px;background:url(../img/bg-clean.webp) 55% 100%/cover no-repeat;background-image:image-set(url(../img/bg-clean.avif) type("image/avif"),url(../img/bg-clean.webp) type("image/webp"));clip-path:polygon(0 clamp(30px,9vw,70px),100% 0,100% 100%,0 100%)}
 }
 
 /* Schräge Section-Übergänge */

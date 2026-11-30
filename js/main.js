@@ -83,7 +83,7 @@ $$('.dthumbs button').forEach(function(b){
   b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title='Karte: Betriebshof Zeisberg, Tomphecke 20, Mönchengladbach';f.loading='lazy';m.innerHTML='';m.appendChild(f);});
 })();
 
-/* Kontaktformular: öffnet das Mailprogramm mit vorbefüllter Anfrage */
+/* Kontaktformular: sendet die Anfrage an Formspark */
 (function(){
   var f=document.getElementById('anfrage'),out=document.getElementById('f-msgout');if(!f)return;
   var g=new URLSearchParams(location.search).get('g');
@@ -93,15 +93,21 @@ $$('.dthumbs button').forEach(function(b){
     for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===want)sel.selectedIndex=i;}
     if(msg&&!msg.value)msg.value='Ich interessiere mich für: '+g+'\n';
   }
+  var btn=f.querySelector('button[type=submit]'),label=btn?btn.innerHTML:'';
+  function say(t,ok){out.textContent=t;out.style.color=ok?'#1d1d1b':'#c1170e';out.style.fontWeight=ok?'700':'400';}
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
-    var v=function(id){return document.getElementById(id).value.trim();};
-    if(!v('f-name')||!v('f-mail')){out.textContent='Bitte gib Name und E-Mail an.';return;}
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('f-mail'))){out.textContent='Bitte gib eine gültige E-Mail-Adresse an.';return;}
-    if(!document.getElementById('f-ds').checked){out.textContent='Bitte stimme der Datenschutzerklärung zu.';return;}
-    out.textContent='';
-    var body='Name: '+v('f-name')+'\nE-Mail: '+v('f-mail')+'\nTelefon: '+v('f-tel')+'\nGerät: '+v('f-typ')+'\nZeitraum: '+v('f-von')+' bis '+v('f-bis')+'\n\n'+v('f-msg');
-    location.href='mailto:info@zeisberg-arbeitsbuehnen.de?subject='+encodeURIComponent('Anfrage Arbeitsbühne')+'&body='+encodeURIComponent(body);
+    var v=function(id){var e=document.getElementById(id);return e?e.value.trim():'';};
+    if(!v('f-name')||!v('f-mail')){say('Bitte gib Name und E-Mail an.');return;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('f-mail'))){say('Bitte gib eine gültige E-Mail-Adresse an.');return;}
+    if(!document.getElementById('f-ds').checked){say('Bitte stimme der Datenschutzerklärung zu.');return;}
+    var data={};new FormData(f).forEach(function(val,key){data[key]=val;});
+    btn.disabled=true;btn.textContent='Wird gesendet …';say('',true);
+    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok)throw new Error(r.status);
+        f.reset();say('Danke, deine Anfrage ist angekommen. Wir melden uns schnell bei dir.',true);})
+      .catch(function(){say('Das hat leider nicht geklappt. Ruf uns bitte an: 0177 9582309 oder schreib an info@zeisberg-arbeitsbuehnen.de.');})
+      .then(function(){btn.disabled=false;btn.innerHTML=label;});
   });
 })();
 })();
