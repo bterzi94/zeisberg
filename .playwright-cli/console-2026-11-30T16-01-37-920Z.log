@@ -1,0 +1,17 @@
+[    2184ms] [INFO] %cThis banner cannot be used on this website. Please log in to your CookieScript account and check the domain settings for this banner. background: #2196F3; color: white; font-weight: bold; padding: 2px 5px; border-radius: 3px; @ https://cdn.cookie-script.com/s/3f7fe1f2c3ac9a91e55c3a8d95307e48.js:36
+[    3213ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://challenges.cloudflare.com') does not match the recipient window's origin ('https://bterzi94.github.io'). @ https://challenges.cloudflare.com/turnstile/v0/api.js:1
+[    5272ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/563170388:1796052628:A_ZGgFqjcix90Mgu_bo34GV-0MCZmh-gPfJiQCTlTF0/a62b127498987b12/CsIAbj_jvvcHGYaCR2pOb3gn8j6FvHoaheY8gYTanHqroyGyyT8l09lzXfTJcAIRy93O2Pvrj6uTgTh8JcPN2Km5fvV_jKM-X5Otx_rQpX2P1GqlRR6fdyRCX_590vFeuA:0
+[    5290ms] Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.
+    at x (https://challenges.cloudflare.com/turnstile/v0/api.js:1:17327)
+    at P (https://challenges.cloudflare.com/turnstile/v0/api.js:1:60336)
+    at I (https://challenges.cloudflare.com/turnstile/v0/api.js:1:66194)
+[   16096ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/563170388:1796052628:A_ZGgFqjcix90Mgu_bo34GV-0MCZmh-gPfJiQCTlTF0/a62b12c4bb99576b/CkfNZoo9JX81yRe6VPeLZEgD7EJAv8SV6burPTORkQHcSUjfmjRNfujNaArJCMxmtp50d_dXcHeVBQwDiIAHwa-jeg8IBy6aEq516wp2qANf9Pi_u0MDDna_Fd1psNJgtw:0
+[   16110ms] Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.
+    at x (https://challenges.cloudflare.com/turnstile/v0/api.js:1:17327)
+    at P (https://challenges.cloudflare.com/turnstile/v0/api.js:1:60336)
+    at I (https://challenges.cloudflare.com/turnstile/v0/api.js:1:66194)
+[   28520ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/563170388:1796052628:A_ZGgFqjcix90Mgu_bo34GV-0MCZmh-gPfJiQCTlTF0/a62b13084bdb576b/CkIy17IMgIIFUdn9zKYfRmrJTdRjJe5zXWROGBIVK7haetbFecc-4r-UkNAhddgNKi9EEHx2naEDYTTEnebEk556sgVF-y054YDBAiP_t4V_WsLDcCanUssEsT503_NM3A:0
+[   28533ms] Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.
+    at x (https://challenges.cloudflare.com/turnstile/v0/api.js:1:17327)
+    at P (https://challenges.cloudflare.com/turnstile/v0/api.js:1:60336)
+    at I (https://challenges.cloudflare.com/turnstile/v0/api.js:1:66194)
